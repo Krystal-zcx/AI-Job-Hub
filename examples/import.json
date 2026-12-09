@@ -1,0 +1,26 @@
+{
+  "schema": "ai-job-hub-import-v1",
+  "name": "产品运营实习生（虚构）",
+  "orders": {
+    "intern": [
+      "xqb",
+      "expo"
+    ],
+    "project": [
+      "ai",
+      "biz"
+    ]
+  },
+  "items": {
+    "xqb": {
+      "bullets": [
+        {
+          "oldTitle": "栏目选题整理",
+          "title": "栏目选题整理与复盘",
+          "suggest": "整理栏目选题，按受众需求归类并记录筛选依据。",
+          "reason": "明确工作对象与交付物"
+        }
+      ]
+    }
+  }
+}
